@@ -4,7 +4,7 @@
 
 # 디자인
 
-- 브랜딩(로고, 색상, 글꼴)
+- [브랜딩(로고, 색상, 글꼴)](https://github.com/muhojang/chaekgyeol-remake/wiki/%EB%B8%8C%EB%9E%9C%EB%94%A9(%EB%A1%9C%EA%B3%A0,-%EC%83%89%EC%83%81,-%EA%B8%80%EA%BC%B4))
 - 화면 디자인
 
 # 개발 컨벤션
