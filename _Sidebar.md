@@ -9,6 +9,6 @@
 
 # 개발 컨벤션
 
-- 코드 스타일
+- [코드 스타일](https://github.com/muhojang/chaekgyeol-remake/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
 - Git 컨벤션
 - 브랜치 전략
