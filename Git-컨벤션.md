@@ -40,9 +40,9 @@ _branch마다 역할을 두어 운영할 방식을 정합니다._
 | **build** | 프로젝트 gradle 파일이나 설정 수정 | `build: firebase 의존성 추가` |
 
 <details>
-<summary> Gemini를 활용하여 커밋 메시지를 생성할 때 사용할 프롬프트 </summary>\
+<summary> Gemini를 활용하여 커밋 메시지를 생성할 때 사용할 프롬프트 </summary>
 
-- 아래의 프롬프트를 Tools -> Gemini -> Prompt Libaray 옵션에서 커밋 메시지 룰에 추가합니다.
+- 아래의 프롬프트를 Settings -> Tools -> AI -> Prompt Libaray 옵션에 접근한 다음, Built-In Actions -> Commit Message Generation에 추가합니다.
 - 이후 커밋 시 제미나이 아이콘을 눌러 메시지를 생성, 활용합니다.
 
 ```text
