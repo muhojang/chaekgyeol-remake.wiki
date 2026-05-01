@@ -2,11 +2,6 @@
 
 - [기획서](https://github.com/muhojang/chaekgyeol-remake/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-# 개발 컨벤션
-
-- [코드 스타일](https://github.com/muhojang/chaekgyeol-remake/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
-- [Git 컨벤션](https://github.com/muhojang/chaekgyeol-remake/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
 # 기술 검토
 
 - UI 프레임워크
@@ -14,6 +9,11 @@
 - 카메라 라이브러리
 - 책 검색 API
 - OCR API
+
+# 개발 컨벤션
+
+- [코드 스타일](https://github.com/muhojang/chaekgyeol-remake/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC)
+- [Git 컨벤션](https://github.com/muhojang/chaekgyeol-remake/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 디자인
 
